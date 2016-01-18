@@ -1,7 +1,6 @@
 _(Original: https://code.google.com/p/marisa-trie/wiki/BenchmarkResults)_
 
-ベンチマーク
-いくつかのキー集合に対して，marisa-benchmark を実行してみました．実行環境は以下のとおりです．
+For some of the key set, I tried to run the marisa-benchmark. Execution environment are as follows.
 
 CPU      | Core 2 Duo U9600 1.60GHz
 ---------|--------------------------
@@ -10,14 +9,7 @@ OS       | 64-bit Ubuntu Desktop 10.04
 
 * version: 0.1.5
 
-* ベンチマーク
-  * 日本語版 Wikipedia タイトル
-  * 英語版 Wikipedia タイトル
-  * 日本語ウェブコーパス
-  * MeCab 用 IPA 辞書
-  * WordNet 3.0
-
-# 日本語版 Wikipedia タイトル
+# Japanese version of Wikipedia titles
 
 ```
 $ gzip -cd jawiki-20110129-all-titles-in-ns0.gz | head -10000 | tail -5
@@ -26,6 +18,13 @@ $ gzip -cd jawiki-20110129-all-titles-in-ns0.gz | head -10000 | tail -5
 2005年のカタルーニャグランプリ
 2005年のカタールグランプリ
 2005年のサッカー
+```
+Of the 2005 Australian Grand Prix _(road race)_
+Of the 2005 All-Star game _(Nippon Professional Baseball)_
+2005 of the Catalonia Grand Prix 
+2005 Qatar Grand Prix 
+2005 of soccer
+```
 
 $ gzip -cd jawiki-20110129-all-titles-in-ns0.gz | marisa-benchmark -n5
 #tries: 1 - 5
@@ -49,7 +48,7 @@ total length: 24438317
 ------+---------+---------+-------+-------+-------+-------+-------+-------
 ```
 
-# 英語版 Wikipedia タイトル
+# English Wikipedia titles
 ```
 $ gzip -cd enwiki-20110115-all-titles-in-ns0.gz | head -100000 | tail -5
 1990–91_Yemeni_League
@@ -77,7 +76,10 @@ total length: 158943710
      4  14917808  41999440  189.46  526.34  498.45  461.50  459.96  412.32
      5  15037450  41746856  188.94  532.78  492.82  456.41  455.16  408.65
 ------+---------+---------+-------+-------+-------+-------+-------+-------
-日本語ウェブコーパス
+```
+
+# Japanese web corpus
+```
 $ wget http://dist.s-yata.jp/corpus/nwc2010/ngrams/word/over999/7gms/7gm-0000.xz
 
 $ xz -cd 7gm-0000.xz | head -5
@@ -86,6 +88,13 @@ $ xz -cd 7gm-0000.xz | head -5
 " ( ソーシャルブックマーク と は ) </S>      27592
 " ( ダブル クォーテーション ) を つける        7460
 " - レビュー を すべて 見る </S>  1082
+
+10480 in the "" Tokyo ""
+ Keywords 9271 the "" Tokyo ""
+ "(The social bookmarks) and </ S> 27592
+ "Put a (double quotation) 7460
+ "- See all my reviews </ S> 1082
+
 
 $ xz -cd 7gm-0000.xz | marisa-benchmark -n5
 #tries: 1 - 5
@@ -109,7 +118,8 @@ total length: 40778650
 ------+---------+---------+-------+-------+-------+-------+-------+-------
 ```
 
-# MeCab 用 IPA 辞書
+# IPA dictionary for MeCab
+
 ```
 $ tar zxf mecab-ipadic-2.7.0-20070801.tar.gz
 
