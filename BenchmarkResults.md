@@ -1,3 +1,5 @@
+_(Original: https://code.google.com/p/marisa-trie/wiki/BenchmarkResults)_
+
 ベンチマーク
 いくつかのキー集合に対して，marisa-benchmark を実行してみました．実行環境は以下のとおりです．
 
