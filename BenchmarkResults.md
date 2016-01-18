@@ -1,7 +1,8 @@
 _(Original: https://code.google.com/p/marisa-trie/wiki/BenchmarkResults)_
 
-For some of the key set, I tried to run the marisa-benchmark. Execution environment are as follows.
+For some of the key set, I tried to run the marisa-benchmark.
 
+Execution | environment
 ---------|-------------------------
 CPU      | Core 2 Duo U9600 1.60GHz
 OS       | 64-bit Ubuntu Desktop 10.04
