@@ -1,4 +1,4 @@
-It is a document about the basic usage of marisa-trie.
+It is a document about the basic usage of marisa-trie. _(roughly translated from japanese)_
 
 version: 0.1.5
 
