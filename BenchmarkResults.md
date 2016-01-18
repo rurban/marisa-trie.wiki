@@ -19,13 +19,14 @@ $ gzip -cd jawiki-20110129-all-titles-in-ns0.gz | head -10000 | tail -5
 2005年のカタールグランプリ
 2005年のサッカー
 ```
-Of the 2005 Australian Grand Prix _(road race)_
-Of the 2005 All-Star game _(Nippon Professional Baseball)_
-2005 of the Catalonia Grand Prix 
-2005 Qatar Grand Prix 
-2005 of soccer
-```
 
+* Of the 2005 Australian Grand Prix _(road race)_
+* Of the 2005 All-Star game _(Nippon Professional Baseball)_
+* 2005 of the Catalonia Grand Prix 
+* 2005 Qatar Grand Prix 
+* 2005 of soccer
+
+```
 $ gzip -cd jawiki-20110129-all-titles-in-ns0.gz | marisa-benchmark -n5
 #tries: 1 - 5
 trie: patricia
