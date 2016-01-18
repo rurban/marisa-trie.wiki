@@ -1,4 +1,4 @@
-It is a document about the basic usage of marisa-trie. _(roughly translated from japanese)_
+It is a document about the basic usage of marisa-trie. _(roughly translated from japanese. Original: https://code.google.com/p/marisa-trie/wiki/HowTo)_
 
 version: 0.1.5
 
