@@ -176,3 +176,5 @@ predict("a"):
 ```
 
 Detailed explanation about the library interface is in [LibraryInterface](LibraryInterface).
+
+A easier C language wrapper is at https://github.com/polachok/marisa-trie-c, but you still need a C++ compiler
