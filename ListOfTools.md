@@ -1,6 +1,6 @@
 _(Sorry, only roughly translated from japanese, original: https://code.google.com/p/marisa-trie/wiki/ListOfTools)_
 
-marisa-trie contains five command-line tool. Function tools, construction of a dictionary, search from the dictionary, and has become a dictionary of the benchmark. Each tool option (to display the help -h because there is), please be effectively utilized.
+marisa-trie contains five command-line tool. Function tools, construction of a dictionary, search from the dictionary, and has become a dictionary of the benchmark. Each tool supports --help or -h.
 
 version: 0.1.5
 
