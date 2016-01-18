@@ -53,12 +53,12 @@ typedef  enum marisa_status_ {
   // will occur if you. 
   MARISA_STATE_ERROR       =  2 , 
 
-  // is an error that occurs when the // argument is incorrect. A NULL pointer and out-of-range values 
-  ​​// might be generated when you pass as // argument. 
+  // is an error that occurs when the argument is incorrect. A NULL pointer and out-of-range values
+  ​​// might be generated when you pass as argument. 
   MARISA_PARAM_ERROR       =  3 , 
 
-  // Basically, when a key set that is entered is too large, or the search results 
-  // is the error that occurs when a too large //. Instead of `std::length_error ' 
+  // Basically, when a key set that is entered is too large, or the search results
+  // is the error that occurs when a too large. Instead of `std::length_error ' 
   // I'm using as. 
   MARISA_SIZE_ERROR        =  4 , 
 
@@ -68,7 +68,7 @@ typedef  enum marisa_status_ {
   // is an error indicating that it has failed to input and output. 
   MARISA_IO_ERROR          =  6 , 
 
-  it is an error that is not // assumed. There is a possibility, which is a library of bug. 
+  // it is an error that is not assumed. There is a possibility, which is a library of bug. 
   MARISA_UNEXPECTED_ERROR =  7 
 } marisa_status ;
 ```
@@ -158,20 +158,20 @@ bool read ( int fd );
 bool read ( std::istream & stream ); 
 bool read ( Reader  & Reader );
 ```
-Enter the dictionary, such as from a file. To specify the input source, as well as file name, file descriptor and std::FILE * , std::ostream & also I can use.
+Enter the dictionary, such as from a file. To specify the input source, as well as file name, file descriptor and std::FILE* , std::ostream& also I can use.
 
-offset and whence calls after you open the file std::fseek () will be the second and third arguments of.
+offset and whence calls after you open the file std::fseek() will be the second and third arguments of.
 
 Save () , write ()
 ```
-bool Save ( const  char  * filename ,  bool Trunc_flag =  true , 
+bool Save ( const  char  * filename ,  bool trunc_flag =  true , 
     long offset =  0 ,  int whence = SEEK_SET )  const ; 
 bool fwrite (:: FILE * file )  const ; 
 bool write ( int fd )  const ; 
 bool write ( std::ostream & stream )  const ; 
 bool write ( Writer  & Writer )  const ;
 ```
-I will output the dictionary to a file, etc.. To specify the output destination, not only the file name, file descriptor and std::FILE * , std::istream & also you can use.
+I will output the dictionary to a file, etc.. To specify the output destination, not only the file name, file descriptor and std::FILE* , std::istream& also you can use.
 
 trunc_flag is a flag that specifies whether to truncate the file. The true long to perform the truncation, and false to override, leaving the old content if it is.
 
