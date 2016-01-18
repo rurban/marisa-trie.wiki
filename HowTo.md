@@ -2,13 +2,13 @@ It is a document about the basic usage of marisa-trie. _(roughly translated from
 
 version: 0.1.5
 
-# compatibility
+# Compatibility
 
 Since the marisa-trie 0.1.0 is backward compatible, dictionary that was constructed in 0.0.1 can also be used 0.1.0. For a dictionary that was constructed in 0.1.0, if TAIL is not a binary mode, you can use even 0.0.1. In addition, a dictionary of marisa-trie 0.1.1 because it is the same as 0.1.0, and can be used as it is.
 
 dictionary format in marisa-trie 0.1.2 has been little change. Since compatibility is not, 0.0.1 and 0.1.0, it is not possible to use a dictionary that was constructed in 0.1.1. Reconstruction of the dictionary is required. In addition, marisa-trie 0.1.3, 0.1.4, 0.1.5 of the dictionary because it is the same as 0.1.2, and can be used as it is.
 
-# Build installation
+# Build + Install
 
 ## gcc
 g++/clang++ and make as long as it is the environment that has been installed, configure and make , you can build, and install a combination of.
@@ -24,13 +24,14 @@ sudo make install
 
 # Visual Studio
 
-Visual Studio 2008 solution ( .sln ) and project ( .vcproj ) is vs2008 / located in the following. If Visual Studio 2008 or later, vs2008 / Vs2008.Sln has become to be able to build it by simply opening a.
+Visual Studio 2008 solution (.sln) and project (.vcproj) files for vs2008 are provided. 
+If Visual Studio 2008 or later, vs2008 / vs2008.sln has become to be able to build it by simply opening it.
 
 In Visual Studio 2008 and earlier environment, you need to create a new project. If you create a project, and I think that it can be built without any problems, but can not assert that because it does not try.
 
 # Tools
 
-Tools included in the marisa-trie are marisa-build, marisa-lookup, marisa-find, marisa-predict, marisa-benchmark and work as follows.
+Tools included in marisa-trie are `marisa-build`, `marisa-lookup`, `marisa-find`, `marisa-predict`, `marisa-benchmark` and work as follows.
 
 ```
 # build a dictionary
@@ -79,12 +80,13 @@ total length: 24438317
      2   2136398   7355508  278.30  628.04  599.20  551.38  546.25  510.62
      3   2316597   6806033  266.92  556.60  531.42  497.64  487.32  458.76
 ------+---------+---------+-------+-------+-------+-------+-------+-------
+```
 
-A little more detailed description of each tool is [ListOfTools] located in. results of running against some of the key set the marisa-benchmark is [BenchmarkResults] located in.
+A little more detailed description of each tool is in [ListOfTools]. Results of running against some of the key set the marisa-benchmark is in [BenchmarkResults].
 
 # Library
 
-This is a sample code using libmarisa is a library of marisa-trie. In this sample, to build a dictionary that has registered four types of key, we have conducted a search from the dictionary that has been built.
+This is a sample code using `libmarisa`. In this sample, to build a dictionary that has registered four types of key, we have conducted a search from the dictionary that has been built.
 
 ```
 // sample.cc
