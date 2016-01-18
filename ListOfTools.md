@@ -4,7 +4,7 @@ version: 0.1.5
 
 # marisa-build
 
-It is a tool to build a dictionary from the given key set. of Libmarisa marisa :: Trie :: build () and I correspond.
+It is a tool to build a dictionary from the given key set of Libmarisa marisa::Trie::build() and corresponding.
 
 If there is a non-option argument, it treats them as the name of the input file. If there is no specification of the input file, it's getting to read the key set from the standard input. In addition, if more than one input file is specified, you can build one of the dictionary by concatenating them. For input is a key set of newline-delimited, horizontal tab ( '\ t' for the line that contains), it has become to handle the end of the subsequent horizontal tab as the weight of the key.
 
