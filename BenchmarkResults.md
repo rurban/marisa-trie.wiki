@@ -3,9 +3,8 @@ _(Original: https://code.google.com/p/marisa-trie/wiki/BenchmarkResults)_
 For some of the key set, I tried to run the marisa-benchmark. Execution environment are as follows.
 
 CPU      | Core 2 Duo U9600 1.60GHz
----------|--------------------------
 OS       | 64-bit Ubuntu Desktop 10.04
-コンパイラ | gcc version 4.4.3
+Compiler | g++ version 4.4.3
 
 * version: 0.1.5
 
