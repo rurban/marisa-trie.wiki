@@ -1,17 +1,21 @@
 ベンチマーク
 いくつかのキー集合に対して，marisa-benchmark を実行してみました．実行環境は以下のとおりです．
 
-CPU	Core 2 Duo U9600 1.60GHz
-OS	64-bit Ubuntu Desktop 10.04
-コンパイラ	gcc version 4.4.3
-version: 0.1.5
-ベンチマーク
-日本語版 Wikipedia タイトル
-英語版 Wikipedia タイトル
-日本語ウェブコーパス
-MeCab 用 IPA 辞書
-WordNet 3.0
-日本語版 Wikipedia タイトル
+CPU      | Core 2 Duo U9600 1.60GHz
+---------|--------------------------
+OS       | 64-bit Ubuntu Desktop 10.04
+コンパイラ | gcc version 4.4.3
+
+* version: 0.1.5
+
+* ベンチマーク
+  * 日本語版 Wikipedia タイトル
+  * 英語版 Wikipedia タイトル
+  * 日本語ウェブコーパス
+  * MeCab 用 IPA 辞書
+  * WordNet 3.0
+
+# 日本語版 Wikipedia タイトル
 
 ```
 $ gzip -cd jawiki-20110129-all-titles-in-ns0.gz | head -10000 | tail -5
