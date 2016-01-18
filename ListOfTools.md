@@ -6,7 +6,7 @@ version: 0.1.5
 
 # marisa-build
 
-It is a tool to build a dictionary from the given key set of Libmarisa marisa::Trie::build() and corresponding.
+Tool to build a dictionary from the given key set, corresponds to libmarisa `marisa::Trie::build()`.
 
 If there is a non-option argument, it treats them as the name of the input file. If there is no specification of the input file, it's getting to read the key set from the standard input. In addition, if more than one input file is specified, you can build one of the dictionary by concatenating them. For input is a key set of newline-delimited, horizontal tab ( '\t' for the line that contains), it has become to handle the end of the subsequent horizontal tab as the weight of the key.
 
@@ -31,7 +31,7 @@ Options:
 
 # marisa-lookup
 
-It is a perfect match search to do tool. libmarisa of marisa :: Trie :: lookup () and I correspond.
+Tool for perfect match search, corresponds to libmarisa of `marisa::Trie::lookup()`.
 
 In addition to options, it is adapted to receive the file name of the dictionary as an argument. If you do not have a dictionary specified, or Please note that handled as an error when multiple dictionary has been specified.
 
@@ -47,7 +47,7 @@ Options:
 
 # marisa-find
 
-It is a tool to search for the key that matches the first part of the given string. libmarisa of marisa :: Trie :: find () I correspond with.
+Tool to search for the key that matches the first part of the given string, corresponds to libmarisa of `marisa:: Trie::find()`.
 
 In addition to options, it is adapted to receive the file name of the dictionary as an argument. If you do not have a dictionary specified, or Please note that handled as an error when multiple dictionary has been specified.
 
@@ -68,7 +68,7 @@ Options:
 
 # marisa-predict
 
-It is a tool to obtain the key that begins with the given string. libmarisa of marisa :: Trie :: predict () it corresponds with.
+Tool to obtain the key that begins with the given string, corresponds to libmarisa `marisa::Trie::predict()`.
 
 In addition to options, it is adapted to receive the file name of the dictionary as an argument. If you do not have a dictionary specified, or Please note that handled as an error when multiple dictionary has been specified.
 
