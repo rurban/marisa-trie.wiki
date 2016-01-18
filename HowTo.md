@@ -1,14 +1,6 @@
 It is a document about the basic usage of marisa-trie.
 
-* version: 0.1.5
-
-* How to use
-  * compatibility
-  * Build installation
-    * gcc
-    * Visual Studio
-  * tool
-  * Library
+version: 0.1.5
 
 # compatibility
 
