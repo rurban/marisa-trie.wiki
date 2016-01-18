@@ -20,16 +20,16 @@ class Exception {
 
   Exception  & operator = ( const  Exception  & rhs ); 
 
-  name of // throws an exception file (__FILE__) I returns. 
+  // name of file that threw the exception (__FILE__)
   const  char  * filename ()  const ; 
 
-  I will return the // line number that threw the exception (__LINE__). 
+  // line number that threw the exception (__LINE__). 
   int line ()  const ; 
 
-  it will return the // error number. 
+  // return the error number. 
   Status status ()  const ; 
 
-  I will return the string corresponding to the // error number. 
+  // I will return the string corresponding to the error number. 
   // I simply call marisa_strerror (). 
   const  char  * what ()  const ; 
 };
@@ -41,31 +41,31 @@ List of error number, enumeration marisa_status ( marisa::Status is defined as a
 
 ```
 typedef  enum marisa_status_ { 
-  is an interface dedicated // C for the language, it will be returned when there is no problem. 
+  // is an interface dedicated for the C language, it will be returned when there is no problem. 
   MARISA_OK                =  0 , 
 
-  is an interface dedicated for // C language, when you specify an invalid handle 
-  is returned //. 
+  // is an interface dedicated for the C language, when you specify an invalid handle 
+  // is returned. 
   MARISA_HANDLE_ERROR      =  1 , 
 
-  the combination of the operations specified in the state of the // object indicates that it is not appropriate 
-  is // errors. For example, trying to search for marisa::Trie object before construction 
-  will occur if you //. 
+  // the combination of the operations specified in the state of the object indicates that it is not appropriate 
+  // errors. For example, trying to search for marisa::Trie object before construction 
+  // will occur if you. 
   MARISA_STATE_ERROR       =  2 , 
 
-  is an error that occurs when the // argument is incorrect. A NULL pointer and out-of-range values 
-  ​​might be generated when you pass as // argument. 
+  // is an error that occurs when the // argument is incorrect. A NULL pointer and out-of-range values 
+  ​​// might be generated when you pass as // argument. 
   MARISA_PARAM_ERROR       =  3 , 
 
-  the // Basically, when a key set that is entered is too large, or the search results 
-  is the error that occurs when a too large //. Instead of `std::length_error ' 
-  I'm using as //. 
+  // Basically, when a key set that is entered is too large, or the search results 
+  // is the error that occurs when a too large //. Instead of `std::length_error ' 
+  // I'm using as. 
   MARISA_SIZE_ERROR        =  4 , 
 
-  is an error indicating that it has failed to secure // memory. 
+  // is an error indicating that it has failed to secure memory. 
   MARISA_MEMORY_ERROR      =  5 , 
 
-  is an error indicating that it has failed to // input and output. 
+  // is an error indicating that it has failed to input and output. 
   MARISA_IO_ERROR          =  6 , 
 
   it is an error that is not // assumed. There is a possibility, which is a library of bug. 
@@ -80,7 +80,7 @@ const  char  * marisa_strerror ( marisa_status status );
 
 # Interface for C ++
 
-For using libmarisa include `marisa.h`, marisa::Trie it will be used a class. Also, type (to be used as the ID of the key unsigned __int32 or uint32_t The), marisa_uint32 and marisa::UInt32 has given the alias. Below, marisa::Trie has become a commentary. Corresponding header marisa / trie.h is.
+For using libmarisa include `marisa.h`, marisa::Trie it will be used a class. Also, type (to be used as the ID of the key unsigned __int32 or uint32_t), marisa_uint32 and marisa::UInt32 has given the alias. Below, marisa::Trie has become a commentary. Corresponding to header `marisa/trie.h`.
 
 constructor
 ```
