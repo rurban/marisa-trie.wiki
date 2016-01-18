@@ -82,7 +82,7 @@ total length: 24438317
 ------+---------+---------+-------+-------+-------+-------+-------+-------
 ```
 
-A little more detailed description of each tool is in [ListOfTools]. Results of running against some of the key set the marisa-benchmark is in [BenchmarkResults].
+A little more detailed description of each tool is in [ListOfTools](ListOfTools). Results of running against some of the key set the marisa-benchmark is in [BenchmarkResults](BenchmarkResults).
 
 # Library
 
@@ -175,4 +175,4 @@ predict("a"):
 3 keys predicted -  (1, android) (2, app) (3, apple)
 ```
 
-Detailed explanation about the library interface is in [LibraryInterface].
+Detailed explanation about the library interface is in [LibraryInterface](LibraryInterface).
