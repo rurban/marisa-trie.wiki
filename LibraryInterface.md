@@ -1,3 +1,5 @@
+_(Sorry, roughly translated from japanese. Original: https://code.google.com/p/marisa-trie/wiki/LibraryInterface)
+
 In libmarisa there are interfaces for C and for C++. All functions have been implemented by C++, making it to the configuration of the interface for the C language as a wrapper for them are provided.
 
 Version: 0.1.5
